@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ISS-301",
+    "title": "",
+    "priority": "high",
+    "status": "open"
+  },
+  {
+    "id": "ISS-302",
+    "title": "Valid first occurrence",
+    "priority": "medium",
+    "status": "open"
+  },
+  {
+    "id": "ISS-302",
+    "title": "Duplicate ID record",
+    "priority": "low",
+    "status": "closed"
+  },
+  {
+    "id": "ISS-303",
+    "title": "Unknown severity label",
+    "priority": "urgent",
+    "status": "open"
+  }
+]

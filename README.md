@@ -1,0 +1,39 @@
+# DevInsight AI Lite — Week 01: Python Issue-Processing Utility
+
+## Overview
+A lightweight Python utility for reading, validating, searching, sorting, and summarizing software issue records.
+
+## Student & Submission Info
+- **Student Name:** <Your Full Name>
+- **GitHub Username:** <your-github-username>
+- **Week 01 Work Link:** <link-to-week-01-folder-or-commit>
+
+## Setup & Run Instructions
+
+### 1. Create and activate a virtual environment
+**macOS / Linux:**
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+**Windows (PowerShell):**
+```powershell
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+```
+
+### 2. Run the utility
+```bash
+python -m src.main
+```
+
+## Big-O Complexity Explanation: `validate_records(raw_records)`
+- **Time Complexity:** $O(n)$, where $n$ is the number of input records. Each record is visited once, and checking/inserting `issue_id` into a Python `set` (`seen_ids`) takes $O(1)$ average time.
+- **Space Complexity:** $O(n)$ in the worst case to store up to $n$ validated `Issue` objects, $n$ IDs in `seen_ids`, and error entries for invalid records.
+
+## Boundary Cases Tested
+- **Empty list (`[]`):** Returns empty valid/error lists and zero counts without crashing.
+- **Missing or empty title:** Rejected by `Issue.from_dict()` with a clear `ValidationError`.
+- **Duplicate ID:** Detected in $O(1)$ average time via `seen_ids` (`set`) and recorded in rejected items.
+- **Invalid priority:** Rejected when outside `{"low", "medium", "high", "critical"}`.

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ISS-201",
+    "title": "API rate limit returns 500 instead of 429",
+    "priority": "high",
+    "status": "open"
+  },
+  {
+    "id": "ISS-202",
+    "title": "Add keyboard shortcut for quick search",
+    "priority": "medium",
+    "status": "in_progress"
+  },
+  {
+    "id": "ISS-203",
+    "title": "Database connection pool exhaustion under load",
+    "priority": "critical",
+    "status": "open"
+  },
+  {
+    "id": "ISS-204",
+    "title": "Update copyright year in docs",
+    "priority": "low",
+    "status": "closed"
+  }
+]
