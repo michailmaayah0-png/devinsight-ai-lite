@@ -4,9 +4,10 @@
 A lightweight Python utility for reading, validating, searching, sorting, and summarizing software issue records.
 
 ## Student & Submission Info
-- **Student Name:** <Your Full Name>
-- **GitHub Username:** <your-github-username>
-- **Week 01 Work Link:** <link-to-week-01-folder-or-commit>
+- **Student Name:** michailmaayah
+- **GitHub Username:** michailmaayah0
+- **Week 01 Work Link:** [https://github.com/michailmaayah0-png/devinsight-ai-lite]
+
 
 ## Setup & Run Instructions
 
