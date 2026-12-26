@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+  <h1 class="h3 m-0">Issues</h1>
+  <a class="btn btn-primary" href="/ui/issues/new">+ Create Issue</a>
+</div>
+
+<form class="row g-2 mb-4" method="get" action="/">
+  <div class="col-12 col-md-4">
+    <input class="form-control" type="search" name="q" value="{{ q or '' }}" placeholder="Search title..." />
+  </div>
+  <div class="col-6 col-md-3">
+    <select class="form-select" name="status">
+      <option value="">All Statuses</option>
+      {% for s in ["Open", "Triaged", "In Progress", "Resolved", "Closed", "Rejected", "Duplicate"] %}
+        <option value="{{ s }}" {% if status == s %}selected{% endif %}>{{ s }}</option>
+      {% endfor %}
+    </select>
+  </div>
+  <div class="col-6 col-md-3">
+    <select class="form-select" name="priority">
+      <option value="">All Priorities</option>
+      {% for p in ["Low", "Medium", "High", "Critical"] %}
+        <option value="{{ p }}" {% if priority == p %}selected{% endif %}>{{ p }}</option>
+      {% endfor %}
+    </select>
+  </div>
+  <div class="col-12 col-md-2 d-grid">
+    <button class="btn btn-outline-dark" type="submit">Filter</button>
+  </div>
+</form>
+
+{% if issues %}
+<div class="table-responsive bg-white border rounded">
+  <table class="table table-hover align-middle m-0">
+    <thead class="table-light">
+      <tr>
+        <th>ID</th>
+        <th>Title</th>
+        <th>Status</th>
+        <th>Priority</th>
+        <th></th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for issue in issues %}
+      <tr>
+        <td>#{{ issue.id }}</td>
+        <td>{{ issue.title }}</td>
+        <td><span class="badge bg-secondary">{{ issue.status }}</span></td>
+        <td>{{ issue.priority }}</td>
+        <td class="text-end">
+          <a class="btn btn-sm btn-outline-primary" href="/ui/issues/{{ issue.id }}">Open</a>
+        </td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% else %}
+<div class="alert alert-info">No issues match the current filters.</div>
+{% endif %}
+{% endblock %}
