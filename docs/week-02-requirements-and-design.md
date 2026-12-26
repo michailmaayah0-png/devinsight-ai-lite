@@ -56,7 +56,7 @@
 
 
 ### 3.1 Use-Case View
-```mermaid
+---mermaid
 flowchart LR
     Rep[Reporter] --> UC1((Submit Issue))
     Rep --> UC2((View Own Issues))
@@ -66,11 +66,11 @@ flowchart LR
     Dev --> UC6((Add Resolution Note))
     Adm[Admin] --> UC7((Manage Roles & Categories))
     UC3 -.->|includes| UC8((Search & Filter))
-```
+
 
     
 ### 3.2 System Architecture
-```mermaid
+mermaid
     flowchart TB
     subgraph Client[Browser / Client]
         UI[Issue UI & Client Validation]
@@ -96,7 +96,7 @@ erDiagram
     ISSUES ||--o{ ISSUE_COMMENTS : has
     ISSUES ||--o{ AUDIT_LOGS : tracks
     USERS ||--o{ AUDIT_LOGS : performs
-
+``
     USERS {
         int id PK
         string name
@@ -132,7 +132,7 @@ erDiagram
         datetime created_at
     }
 
-```
+
 ## 4. Requirement-to-Feature Mapping & GitHub Backlog
 
 | Req ID | Feature / Module | Story | GitHub Issue Title | Priority |
