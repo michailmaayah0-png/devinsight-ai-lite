@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block content %}
+<h1 class="h3 mb-3">{{ "Edit Issue #" ~ issue.id if issue else "Create Issue" }}</h1>
+
+{% if error %}
+  <div class="alert alert-danger">{{ error }}</div>
+{% endif %}
+
+<form method="post" action="{{ '/ui/issues/' ~ issue.id ~ '/edit' if issue else '/ui/issues/new' }}" class="card card-body bg-white">
+  <div class="mb-3">
+    <label class="form-label" for="title">Title</label>
+    <input id="title" name="title" class="form-control" required minlength="3" value="{{ issue.title if issue else '' }}" />
+  </div>
+  <div class="mb-3">
+    <label class="form-label" for="description">Description</label>
+    <textarea id="description" name="description" class="form-control" rows="3">{{ issue.description if issue and issue.description else '' }}</textarea>
+  </div>
+  <div class="row g-3 mb-3">
+    <div class="col-md-4">
+      <label class="form-label" for="priority">Priority</label>
+      <select id="priority" name="priority" class="form-select">
+        {% set current_p = issue.priority if issue else "Medium" %}
+        {% for p in ["Low", "Medium", "High", "Critical"] %}
+          <option value="{{ p }}" {% if current_p == p %}selected{% endif %}>{{ p }}</option>
+        {% endfor %}
+      </select>
+    </div>
+    {% if not issue %}
+    <div class="col-md-4">
+      <label class="form-label" for="reporter_id">Reporter ID</label>
+      <input id="reporter_id" name="reporter_id" type="number" min="1" class="form-control" required value="1" />
+    </div>
+    <div class="col-md-4">
+      <label class="form-label" for="category_id">Category ID (optional)</label>
+      <input id="category_id" name="category_id" type="number" min="1" class="form-control" />
+    </div>
+    {% endif %}
+  </div>
+  <div class="d-flex gap-2">
+    <button class="btn btn-primary" type="submit">Save</button>
+    <a class="btn btn-outline-secondary" href="{{ '/ui/issues/' ~ issue.id if issue else '/' }}">Cancel</a>
+  </div>
+</form>
+{% endblock %}
