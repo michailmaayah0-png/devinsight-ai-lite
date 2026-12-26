@@ -54,7 +54,8 @@
 
 ## 3. Diagrams (Mermaid)
 
-### 3.1 Use-Case View
+
+   ### 3.1 Use-Case View
 ```mermaid
 flowchart LR
     Rep[Reporter] --> UC1((Submit Issue))
@@ -62,7 +63,9 @@ flowchart LR
     Tri[Triager] --> UC3((Triage & Prioritize))
     Tri --> UC4((Assign Issue))
     Dev[Assignee] --> UC5((Update Status))
-
+    Dev --> UC6((Add Resolution Note))
+    Adm[Admin] --> UC7((Manage Roles & Categories))
+    UC3 -.->|includes| UC8((Search & Filter))
     flowchart TB
     subgraph Client[Browser / Client]
         UI[Issue UI & Client Validation]
@@ -123,8 +126,7 @@ erDiagram
         string new_status
         datetime created_at
     }
-    ```
-    ---
+
 
 ## 4. Requirement-to-Feature Mapping & GitHub Backlog
 
