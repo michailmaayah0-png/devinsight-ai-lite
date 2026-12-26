@@ -47,3 +47,8 @@ python -m src.main
 - **Web UI URL (local):** `http://127.0.0.1:8000/`
 - **Run Command:** `cd backend && pip install -r requirements.txt && uvicorn app.main:app --reload`
 - **Screenshots:** `docs/week-04-screenshots/`
+## Week 05 — Applied Machine Learning
+- **Student & GitHub:** Michail — `@michailmaayah0-png`
+- **Dataset & Card:** [ml/data/issues_dataset.csv](ml/data/issues_dataset.csv) | [ml/DATASET_CARD.md](ml/DATASET_CARD.md)
+- **Training & Guide:** [ml/train.py](ml/train.py) | [ml/README_ML.md](ml/README_ML.md)
+- **Run Command:** `cd ml && pip install -r requirements.txt && python train.py`
