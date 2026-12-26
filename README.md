@@ -32,6 +32,10 @@ python -m src.main
 ## Big-O Complexity Explanation: `validate_records(raw_records)`
 - **Time Complexity:** $O(n)$, where $n$ is the number of input records. Each record is visited once, and checking/inserting `issue_id` into a Python `set` (`seen_ids`) takes $O(1)$ average time.
 - **Space Complexity:** $O(n)$ in the worst case to store up to $n$ validated `Issue` objects, $n$ IDs in `seen_ids`, and error entries for invalid records.
+- ## Week 03 — Backend & Database
+- **Student & GitHub:** Michail — `@michailmaayah0-png`
+- **Guide & Endpoints:** [backend/README_API.md](backend/README_API.md)
+- **Run Command:** `cd backend && uvicorn app.main:app --reload` (after installing `requirements.txt`)
 
 ## Boundary Cases Tested
 - **Empty list (`[]`):** Returns empty valid/error lists and zero counts without crashing.
