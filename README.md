@@ -52,3 +52,8 @@ python -m src.main
 - **Dataset & Card:** [ml/data/issues_dataset.csv](ml/data/issues_dataset.csv) | [ml/DATASET_CARD.md](ml/DATASET_CARD.md)
 - **Training & Guide:** [ml/train.py](ml/train.py) | [ml/README_ML.md](ml/README_ML.md)
 - **Run Command:** `cd ml && pip install -r requirements.txt && python train.py`
+## Week 07 — Testing and Free Deployment
+- **Student & GitHub:** Michail — `@michailmaayah0-png`
+- **Live HTTPS URL:** `https://YOUR-RENDER-APP.onrender.com/`
+- **Run Tests Locally:** `cd backend && pytest -v`
+- **Notes:** Cold-start delay occurs on Render Free sleep; persistent storage uses Neon Free PostgreSQL.
