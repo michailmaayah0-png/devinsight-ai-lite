@@ -1,0 +1,25 @@
+id,group_id,text,category
+1,g1,"Database connection pool times out under load",Backend
+2,g1,"SQLite database lock error when concurrent writes happen",Backend
+3,g2,"Login button does not respond on mobile Safari",Frontend
+4,g2,"Navbar overlaps issue table on narrow screens",Frontend
+5,g3,"API returns 500 when issue payload is missing title",Backend
+6,g3,"Server throws 500 error on invalid JSON body",Backend
+7,g4,"Jinja2 template fails to render empty search state",Frontend
+8,g4,"Form validation message stays visible after fix",Frontend
+9,g5,"Missing index on issues status column slows queries",Database
+10,g5,"Foreign key constraint not enforced on sqlite connect",Database
+11,g6,"Add rate limiting and API key rotation docs",Security
+12,g6,"Sanitize user input before storing audit logs",Security
+13,g7,"Docker build fails when pip cache is empty",DevOps
+14,g7,"GitHub Actions workflow fails on python 3.12",DevOps
+15,g8,"Dropdown filter resets after pressing browser back",Frontend
+16,g8,"Modal close icon is clipped on small viewports",Frontend
+17,g9,"Migration script drops comments table on rollback",Database
+18,g9,"Backup dump fails for large audit_logs table",Database
+19,g10,"Token expiry allows stale session refresh",Security
+20,g10,"CORS policy allows wildcard origin in prod",Security
+21,g11,"Uvicorn reload worker hangs after syntax error",DevOps
+22,g11,"Environment variable DATABASE_URL ignored in compose",DevOps
+23,g12,"Pagination returns duplicate rows on offset query",Backend
+24,g12,"PATCH status transition allows invalid jump",Backend
