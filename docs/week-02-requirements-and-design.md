@@ -55,7 +55,7 @@
 ## 3. Diagrams (Mermaid)
 
 
-   ### 3.1 Use-Case View
+### 3.1 Use-Case View
 ```mermaid
 flowchart LR
     Rep[Reporter] --> UC1((Submit Issue))
@@ -66,6 +66,9 @@ flowchart LR
     Dev --> UC6((Add Resolution Note))
     Adm[Admin] --> UC7((Manage Roles & Categories))
     UC3 -.->|includes| UC8((Search & Filter))
+    ```
+    ### 3.2 System Architecture
+    ```mermaid
     flowchart TB
     subgraph Client[Browser / Client]
         UI[Issue UI & Client Validation]
