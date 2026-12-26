@@ -42,3 +42,8 @@ python -m src.main
 - **Missing or empty title:** Rejected by `Issue.from_dict()` with a clear `ValidationError`.
 - **Duplicate ID:** Detected in $O(1)$ average time via `seen_ids` (`set`) and recorded in rejected items.
 - **Invalid priority:** Rejected when outside `{"low", "medium", "high", "critical"}`.
+## Week 04 — Full-Stack Web Application
+- **Student & GitHub:** Michail — `@michailmaayah0-png`
+- **Web UI URL (local):** `http://127.0.0.1:8000/`
+- **Run Command:** `cd backend && pip install -r requirements.txt && uvicorn app.main:app --reload`
+- **Screenshots:** `docs/week-04-screenshots/`
